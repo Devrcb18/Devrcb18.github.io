@@ -1,422 +1,630 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Devansh Shukla | AI & ML Developer Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #0a0a0a;
-            --surface: #141414;
-            --accent: #a2ffb3;
-            --text-primary: #ffffff;
-            --text-secondary: #94a3b8;
-            --border: #262626;
-            --font-main: 'Inter', sans-serif;
-            --font-mono: 'JetBrains+Mono', monospace;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Devansh Shukla — Electronics and Communication Engineering student at IIIT Kalyani, interested in AI and machine learning.">
+  <title>Devansh Shukla | Academic Profile</title>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--bg);
-            color: var(--text-primary);
-            font-family: var(--font-main);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        /* --- Navigation --- */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            padding: 20px 5%;
-            background: rgba(10, 10, 10, 0.8);
-            backdrop-filter: blur(10px);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            z-index: 1000;
-            border-bottom: 1px solid var(--border);
-        }
-
-        .logo {
-            font-weight: 800;
-            font-size: 1.2rem;
-            letter-spacing: -1px;
-            color: var(--accent);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 30px;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        .nav-links a:hover {
-            color: var(--accent);
-        }
-
-        /* --- Global Sections --- */
-        section {
-            padding: 120px 10% 80px;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .section-tag {
-            font-family: var(--font-mono);
-            color: var(--accent);
-            font-size: 0.85rem;
-            margin-bottom: 15px;
-            text-transform: lowercase;
-        }
-
-        h2 {
-            font-size: 3rem;
-            font-weight: 800;
-            margin-bottom: 40px;
-            letter-spacing: -1px;
-        }
-/* Update the Home Section to a Grid/Flex layout */
-#home {
-    flex-direction: row;
-    align-items: center;
-    justify-content: space-between;
-    gap: 40px;
-}
-
-.hero-content {
-    flex: 1;
-}
-
-/* The Image Container with the modern cut-edge */
-.hero-image-container {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    position: relative;
-}
-
-.modern-cut-img {
-    width: 100%;
-    max-width: 450px;
-    height: auto;
-    aspect-ratio: 1/1;
-    object-fit: cover;
-    /* This creates the sharp, modern angular cut */
-    clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 25%);
-    border: 2px solid var(--accent);
-    background: var(--surface);
-    transition: transform 0.5s ease;
-}
-
-.modern-cut-img:hover {
-    transform: scale(1.02);
-}
-
-/* Responsive fix for mobile */
-@media (max-width: 768px) {
-    #home {
-        flex-direction: column-reverse;
-        text-align: center;
-        padding-top: 150px;
+  <style>
+    :root {
+      --navy: #db1c29;
+      --ink: #038ffa;
+      --muted: #191c1f;
+      --line: #bde6fb;
+      --paper: #f5f5eb;
+      --soft: #60e8e8;
+      --width: 1040px;
     }
-    .hero-image-container {
-        width: 80%;
-        margin-bottom: 30px;
+
+    * {
+      box-sizing: border-box;
     }
-}
 
-        /* --- About Section --- */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
-        }
+    html {
+      scroll-behavior: smooth;
+    }
 
-        .skills-container {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 20px;
-        }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 16px/1.65 Arial, Helvetica, sans-serif;
+    }
 
-        .skill-tag {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            padding: 6px 14px;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-        }
+    a {
+      color: var(--navy);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
 
-        /* --- Experience Section --- */
-        .exp-item {
-            border-left: 2px solid var(--border);
-            padding-left: 30px;
-            margin-bottom: 50px;
-            position: relative;
-        }
+    a:hover {
+      color: #172f40;
+    }
 
-        .exp-item::before {
-            content: '';
-            position: absolute;
-            left: -7px;
-            top: 0;
-            width: 12px;
-            height: 12px;
-            background: var(--accent);
-            border-radius: 50%;
-        }
+    a:focus-visible {
+      outline: 2px solid var(--navy);
+      outline-offset: 3px;
+    }
 
-        .exp-date {
-            font-family: var(--font-mono);
-            font-size: 0.8rem;
-            color: var(--accent);
-        }
+    .container {
+      width: min(var(--width), calc(100% - 40px));
+      margin-inline: auto;
+    }
 
-        .exp-role {
-            font-size: 1.5rem;
-            font-weight: 700;
-            margin: 5px 0;
-        }
+    .site-header {
+      background: var(--navy);
+      color: #fff;
+    }
 
-        .exp-company {
-            color: var(--text-secondary);
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
+    .header-inner {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
 
-        /* --- Projects Grid --- */
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-            gap: 30px;
-        }
+    .site-name {
+      color: #fff;
+      font: 600 20px/1.2 Georgia, "Times New Roman", serif;
+      text-decoration: none;
+      white-space: nowrap;
+    }
 
-        .project-card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            padding: 30px;
-            border-radius: 8px;
-            transition: transform 0.3s, border-color 0.3s;
-            display: flex;
-            flex-direction: column;
-        }
+    .navigation {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px 20px;
+    }
 
-        .project-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--accent);
-        }
+    .navigation a {
+      color: #edf1f3;
+      font-size: 12px;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
 
-        .project-card h3 {
-            margin-bottom: 15px;
-            font-size: 1.3rem;
-        }
+    .navigation a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
 
-        .project-card p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin-bottom: 20px;
-            flex-grow: 1;
-        }
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 230px;
+      gap: 48px;
+      align-items: center;
+      padding-block: 54px;
+      border-bottom: 1px solid var(--line);
+    }
 
-        /* --- Profiles Section --- */
-        .profile-links {
-            display: flex;
-            gap: 20px;
-            margin-top: 20px;
-        }
+    .eyebrow,
+    .section-number {
+      color: var(--muted);
+      font-size: 12px;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
 
-        .profile-btn {
-            border: 1px solid var(--border);
-            padding: 15px 30px;
-            text-decoration: none;
-            color: var(--text-primary);
-            font-weight: 600;
-            transition: all 0.3s;
-            border-radius: 4px;
-        }
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
 
-        .profile-btn:hover {
-            background: var(--accent);
-            color: #000;
-            border-color: var(--accent);
-        }
-        
+    h1 {
+      margin-bottom: 12px;
+      color: var(--navy);
+      font: 500 clamp(34px, 5vw, 48px)/1.15 Georgia, "Times New Roman", serif;
+    }
 
-        /* --- Intersection Observer Animation --- */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: all 0.8s ease-out;
-        }
+    .intro p {
+      max-width: 680px;
+      margin-bottom: 14px;
+      color: var(--muted);
+    }
 
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
+    .contact-line {
+      font-size: 14px;
+    }
 
-        @media (max-width: 768px) {
-            .about-grid { grid-template-columns: 1fr; }
-            nav .nav-links { display: none; }
-            h2 { font-size: 2.2rem; }
-        }
-    </style>
+    .contact-line a {
+      margin-right: 14px;
+    }
+
+    .portrait {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border: 1px solid var(--line);
+      background: var(--soft);
+    }
+
+    .section {
+      padding-block: 38px;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 20px;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: baseline;
+      gap: 14px;
+      margin-bottom: 22px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--navy);
+      font: 500 25px/1.25 Georgia, "Times New Roman", serif;
+    }
+
+    .section-number {
+      font-family: "Courier New", monospace;
+    }
+
+    .education-entry,
+    .research-entry,
+    .project-entry,
+    .role-entry {
+      margin-bottom: 20px;
+    }
+
+    .education-entry:last-child,
+    .research-entry:last-child,
+    .project-entry:last-child,
+    .role-entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-heading {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 20px;
+      margin-bottom: 3px;
+    }
+
+    .entry-heading h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .entry-date {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .entry-subtitle {
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .entry-description {
+      max-width: 850px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .project-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 36px;
+    }
+
+    .project-entry {
+      padding: 15px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .project-entry:nth-last-child(-n + 2) {
+      border-bottom: 0;
+    }
+
+    .tech {
+      margin-top: 7px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .skills-list {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      gap: 0 20px;
+      margin: 0;
+    }
+
+    .skills-list dt,
+    .skills-list dd {
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .skills-list dt {
+      font-weight: 600;
+    }
+
+    .skills-list dd {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    .achievement-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .achievement-list li {
+      margin-bottom: 8px;
+    }
+
+    .footer {
+      padding-block: 22px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        width: min(100% - 30px, 560px);
+      }
+
+      .header-inner {
+        align-items: flex-start;
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        padding-block: 16px;
+      }
+
+      .navigation {
+        justify-content: flex-start;
+        gap: 8px 14px;
+      }
+
+      .intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding-block: 38px;
+      }
+
+      .portrait {
+        width: min(240px, 75%);
+      }
+
+      .project-list {
+        grid-template-columns: 1fr;
+      }
+
+      .project-entry:nth-last-child(2) {
+        border-bottom: 1px solid var(--line);
+      }
+
+      .skills-list {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-list dt {
+        padding-bottom: 0;
+        border-bottom: 0;
+      }
+
+      .skills-list dd {
+        padding-top: 4px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
 </head>
+
 <body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="site-name" href="#home">Devansh Shukla</a>
 
-    <nav>
-        <div class="logo">// DEVANSH SHUKLA</div>
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#profiles">Profiles</a>
-        </div>
-    </nav>
-<section id="home">
-    <div class="hero-content">
-        <div class="section-tag">// introduction</div>
-        <h1 class="hero-title">Engineering<br>Intelligent<br>Systems.</h1>
-        <p class="hero-subtitle">B.Tech student at IIIT Kalyani focused on Machine Learning, Deep Learning, and building scalable backend architectures.</p>
-        <div class="profile-links">
-            <a href="mailto:devanshc.shukla@gmail.com" class="profile-btn">Contact Me</a>
-        </div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#education">Education</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    
-    <div class="hero-image-container">
-        <img src="https://drive.google.com/thumbnail?id=1YaXr1gYSOHXud29U2jcTAlBd1t1b2W3h&sz=w1000" 
-             alt="Devansh Shukla" 
-             class="modern-cut-img">
-    </div>
-</section>
-    <section id="about" class="reveal">
-        <div class="section-tag">// background</div>
-        <h2>About Me</h2>
-        <div class="about-grid">
-            <div class="about-text">
-                <p>I am a developer at the intersection of Electronic Engineering and Computer Science. My core focus lies in Artificial Intelligence and end-to-end ML pipelines.</p>
-                <br>
-                <p>Currently pursuing B.Tech at Indian Institute of Information Technology Kalyani (2024-2028). I maintain a CGPA of 8.57 while contributing actively to the open-source and competitive data science communities.</p>
-            </div>
-            <div class="skills-block">
-                <p style="font-weight: 600; margin-bottom: 10px;">Technical Toolkit</p>
-                <div class="skills-container">
-                    <span class="skill-tag">Python</span>
-                    <span class="skill-tag">C/C++</span>
-                    <span class="skill-tag">Tensorflow</span>
-                    <span class="skill-tag">Pytorch</span>
-                    <span class="skill-tag">Scikit Learn</span>
-                    <span class="skill-tag">Django</span>
-                    <span class="skill-tag">FastAPI</span>
-                    <span class="skill-tag">MySQL</span>
-                    <span class="skill-tag">OpenCV</span>
-                </div>
-            </div>
-        </div>
+  </header>
+
+  <main>
+    <section class="container intro" id="home">
+      <div>
+        <div class="eyebrow">Electronics and Communication Engineering · IIIT Kalyani</div>
+        <h1>Devansh Shukla</h1>
+        <p>Hello<br> there! I’m a
+          B.Tech student interested in machine learning, language-model systems,
+          and practical AI applications. My work includes research in assistive
+          communication and projects spanning NLP, backend systems, and
+          real-time voice applications.
+        </p>
+        <p class="contact-line">
+          <a href="mailto:devanshc.shukla@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/devansh-shukla-538294322/"
+             target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/Devrcb18"
+             target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.kaggle.com/devanshshukla123"
+             target="_blank" rel="noopener noreferrer">Kaggle</a>
+        </p>
+      </div>
+
+      <img
+        class="portrait"
+        src="https://drive.google.com/thumbnail?id=1YaXr1gYSOHXud29U2jcTAlBd1t1b2W3h&amp;sz=w1000"
+        alt="Portrait of Devansh Shukla">
     </section>
 
-    <section id="experience" class="reveal">
-        <div class="section-tag">// career path</div>
-        <h2>Experience</h2>
-        
-        <div class="exp-item">
-            <div class="exp-date">Nov 2025 - Present</div>
-            <div class="exp-role">Extended Core Member</div>
-            <div class="exp-company">GDG IIIT Kalyani</div>
-            <p>Contributing to event management and planning for the Google Developer Group. Working closely with Google services and their ecosystem applications.</p>
-        </div>
+    <section class="section container" id="education">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <h2>Education</h2>
+      </div>
 
-        <div class="exp-item">
-            <div class="exp-date">Nov 2025 - Present</div>
-            <div class="exp-role">Notebook Expert</div>
-            <div class="exp-company">Kaggle | Competitive Data Science</div>
-            <p>Building optimized end-to-end ML pipelines including feature engineering and hyperparameter tuning. Working with large-scale datasets across NLP and Computer Vision.</p>
+      <div class="education-entry">
+        <div class="entry-heading">
+          <h3>Indian Institute of Information Technology, Kalyani</h3>
+          <span class="entry-date">Expected June 2028</span>
         </div>
-
-        <div class="exp-item">
-            <div class="exp-date">Jan 2025 - Dec 2025</div>
-            <div class="exp-role">Core Member</div>
-            <div class="exp-company">Freesspace (Open Source Society IIIT Kalyani)</div>
-            <p>Collaborated on community projects and fostered a culture of collaborative coding through open-source contribution and event hosting.</p>
+        <div class="entry-subtitle">
+          B.Tech, Electronics and Communication Engineering · CGPA: 8.84/10
         </div>
+        <p class="entry-description">
+          Relevant coursework: Machine Learning and Deep Learning, Signal
+          Processing, Statistics and Probability, Optimization, and
+          Communication Systems.
+        </p>
+      </div>
     </section>
 
-    <section id="projects" class="reveal">
-        <div class="section-tag">// selected works</div>
-        <h2>Projects</h2>
-        <div class="project-grid">
-            <div class="project-card">
-                <h3>ImpactX</h3>
-                <p>An alarm and distribution system for disaster management created during the IIT Guwahati Hackathon using News API.</p>
-            </div>
-            <div class="project-card">
-                <h3>AgriX</h3>
-                <p>Full environment for farmers providing crop yield prediction and disease detection via OpenCV and real-time market data.</p>
-            </div>
-            <div class="project-card">
-                <h3>Legal.AI</h3>
-                <p>Web application powered by FastAPI and LLMs providing automated legal advice and document drafting tailored to regional laws.</p>
-            </div>
-            <div class="project-card">
-                <h3>OCR Form Project</h3>
-                <p>Web app utilizing Pytesseract to extract data from handwritten forms and automate digital filling.</p>
-            </div>
-            <div class="project-card">
-                <h3>Neural Machine Translation</h3>
-                <p>Sequence-to-Sequence (Seq2Seq) model built with PyTorch for English to Hindi translation.</p>
-            </div>
+    <section class="section container" id="research">
+      <div class="section-heading">
+        <span class="section-number">02</span>
+        <h2>Research &amp; Publications</h2>
+      </div>
+
+      <article class="research-entry">
+        <div class="entry-heading">
+          <h3>Research Intern, Department of ECE</h3>
+          <span class="entry-date">Jun – Aug 2026</span>
         </div>
+        <div class="entry-subtitle">
+          Indira Gandhi Delhi Technical University for Women ·
+          Advisor: Dr. Abhishek Gaur
+        </div>
+        <p class="entry-description">
+          Co-authored
+          <a href="https://heyzine.com/flip-book/353e896063.html#page/24"
+             target="_blank" rel="noopener noreferrer">
+            “Agent-Based Hand Sign Recognition for Assistive Speech Communication”
+          </a>,
+          reporting 97.74% validation accuracy on a six-class Indian Sign
+          Language dataset.
+        </p>
+      </article>
     </section>
 
-    <section id="profiles" class="reveal">
-        <div class="section-tag">// connectivity</div>
-        <h2>Profiles</h2>
-        <p>I am always open to collaborations on AI/ML projects and research.</p>
-        <div class="profile-links">
-            <a href="https://www.linkedin.com/in/devansh-shukla-538294322/" class="profile-btn" target="_blank">LinkedIn</a>
-            <a href="https://devrcb18.github.io/" class="profile-btn" target="_blank">GitHub</a>
-            <a href="#" class="profile-btn" target="_blank">Kaggle</a>
-        </div>
+    <section class="section container" id="projects">
+      <div class="section-heading">
+        <span class="section-number">03</span>
+        <h2>Selected Projects</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project-entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/Devrcb18/conversational-ai-system"
+                 target="_blank" rel="noopener noreferrer">
+                Real-Time Voice Ordering Agent
+              </a>
+            </h3>
+          </div>
+          <p class="entry-description">
+            Hindi and English voice agent for orders, tracking, refunds, and
+            FAQs, with barge-in handling and per-call conversation state.
+          </p>
+          <div class="tech">Python · Pipecat · LangGraph · Supabase · Redis</div>
+        </article>
+
+        <article class="project-entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/Devrcb18/Clickbait-Classification-Pipeline"
+                 target="_blank" rel="noopener noreferrer">
+                Clickbait Classification Pipeline
+              </a>
+            </h3>
+          </div>
+          <p class="entry-description">
+            TF-IDF and XGBoost pipeline trained on 32,000 headlines; tuning
+            achieved 0.896 accuracy and 0.890 F1 on the hold-out set.
+          </p>
+          <div class="tech">Python · XGBoost · DVC · MLflow · Docker</div>
+        </article>
+
+        <article class="project-entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/Devrcb18/Scooby_SQL_Doo"
+                 target="_blank" rel="noopener noreferrer">
+                Talk2Data — Text-to-SQL Agent
+              </a>
+            </h3>
+          </div>
+          <p class="entry-description">
+            Flask agent that converts natural-language questions to MySQL
+            queries, with approval before execution and query history.
+          </p>
+          <div class="tech">Flask · LangChain · Groq · MySQL</div>
+        </article>
+
+        <article class="project-entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://huggingface.co/Devrcb/Emergency_informed_Qwen"
+                 target="_blank" rel="noopener noreferrer">
+                Emergency-Informed Qwen
+              </a>
+            </h3>
+          </div>
+          <p class="entry-description">
+            Fine-tuned Qwen2.5-0.5B-Instruct with LoRA to extract structured
+            emergency information in strict JSON format.
+          </p>
+          <div class="tech">PyTorch · Hugging Face PEFT · TRL</div>
+        </article>
+
+        <article class="project-entry">
+          <div class="entry-heading">
+            <h3>
+              <a href="https://github.com/Devrcb18/ODE-solving-through-Neural-Network"
+                 target="_blank" rel="noopener noreferrer">
+                Physics-Informed Neural Network
+              </a>
+            </h3>
+          </div>
+          <p class="entry-description">
+            Implemented a PINN to solve a first-order ODE using automatic
+            differentiation and residual minimization.
+          </p>
+          <div class="tech">Python · PyTorch</div>
+        </article>
+
+        <article class="project-entry">
+          <div class="entry-heading">
+            <h3>Additional Projects</h3>
+          </div>
+          <p class="entry-description">
+            ImpactX (disaster response), AgriX (agriculture), Legal.AI,
+            OCR form processing, and an English-to-Hindi neural machine
+            translation model.
+          </p>
+        </article>
+      </div>
     </section>
 
-    <script>
-        // Simple Intersection Observer for reveal animations
-        const observerOptions = {
-            threshold: 0.1
-        };
+    <section class="section container" id="experience">
+      <div class="section-heading">
+        <span class="section-number">04</span>
+        <h2>Leadership &amp; Achievements</h2>
+      </div>
 
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, observerOptions);
+      <div class="role-entry">
+        <div class="entry-heading">
+          <h3>Secretary, SEAL Robotics Club, IIIT Kalyani</h3>
+          <span class="entry-date">Jan 2026 – Present</span>
+        </div>
+        <p class="entry-description">
+          Coordinate the club’s robotics activities and technical initiatives.
+        </p>
+      </div>
 
-        document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
-    </script>
+      <div class="role-entry">
+        <div class="entry-heading">
+          <h3>Extended Core Member, Google Developer Groups, IIIT Kalyani</h3>
+          <span class="entry-date">Nov 2025 – Present</span>
+        </div>
+        <p class="entry-description">
+          Contribute to event planning for a developer community of more than
+          100 members.
+        </p>
+      </div>
 
+      <div class="role-entry">
+        <div class="entry-heading">
+          <h3>Kaggle Notebooks Expert</h3>
+          <span class="entry-date">Nov 2025 – Present</span>
+        </div>
+        <p class="entry-description">
+          Build machine-learning notebooks across NLP, vision, and tabular data.
+        </p>
+      </div>
+
+      <ul class="achievement-list">
+        <li>
+          <a href="https://www.kaggle.com/certification/competitions/devanshshukla123/mitsui-commodity-prediction-challenge"
+             target="_blank" rel="noopener noreferrer">
+            Ranked 19th in the Mitsui Commodity Prediction Challenge
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <span class="section-number">05</span>
+        <h2>Technical Skills</h2>
+      </div>
+
+      <dl class="skills-list">
+        <dt>Programming</dt>
+        <dd>Python, C++, C, SQL</dd>
+
+        <dt>AI &amp; Machine Learning</dt>
+        <dd>PyTorch, TensorFlow, Scikit-learn, XGBoost, Transformers, RAG, SFT, LoRA</dd>
+
+        <dt>LLM Frameworks</dt>
+        <dd>LangChain, LangGraph, Hugging Face PEFT and TRL</dd>
+
+        <dt>Backend &amp; Databases</dt>
+        <dd>Flask, FastAPI, Streamlit, PostgreSQL, MySQL, SQLite, Redis</dd>
+
+        <dt>Tools</dt>
+        <dd>Git, Docker, DVC, MLflow, DagsHub, GitHub Actions, Jupyter, MATLAB</dd>
+      </dl>
+    </section>
+
+    <section class="section container" id="contact">
+      <div class="section-heading">
+        <span class="section-number">06</span>
+        <h2>Contact</h2>
+      </div>
+
+      <p>
+        <a href="mailto:devanshc.shukla@gmail.com">devanshc.shukla@gmail.com</a>
+        · +91 94505 08006 · Kalyani, West Bengal, India
+      </p>
+      <p class="contact-line">
+        <a href="https://www.linkedin.com/in/devansh-shukla-538294322/"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Devrcb18"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.kaggle.com/devanshshukla123"
+           target="_blank" rel="noopener noreferrer">Kaggle</a>
+      </p>
+    </section>
+  </main>
 </body>
 </html>
